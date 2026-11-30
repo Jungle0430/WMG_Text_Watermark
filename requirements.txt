@@ -1,13 +1,11 @@
 fastapi==0.115.14
+uvicorn
 gradio==5.34.2
-nltk==3.9.1
+requests
 numpy
-PyYAML
-scikit-learn==1.7.0
-scipy==1.16.0
-sentencepiece==0.2.0
-spacy==3.8.7
-tqdm
 transformers==4.53.0
+torch
+# 可选：GPU 上用 vLLM 加速生成（需 V0 引擎，vLLM <= 0.10；0.9.1 自带 torch==2.7.0）
 vllm==0.9.1
+# 可选：从 ModelScope 下载模型（server.py --hub modelscope，默认）
 modelscope

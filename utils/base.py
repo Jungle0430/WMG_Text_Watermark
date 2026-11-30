@@ -15,7 +15,7 @@ def str2bool(v):
     elif v.lower() in ("no", "false", "f", "n", "0"):
         return False
     else:
-        raise "Boolean value expected."
+        raise ValueError("Boolean value expected.")
     
 def setup_seed(seed):
     torch.manual_seed(seed)
